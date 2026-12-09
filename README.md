@@ -1,5 +1,7 @@
 # writing
 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 this repo exists for one reason: an early hackathon link pointed here by mistake. everything it meant to point at lives in the planner:
 
 - [chasko-labs/reinvent26-planner](https://github.com/chasko-labs/reinvent26-planner) — the working code, setup, and docs
